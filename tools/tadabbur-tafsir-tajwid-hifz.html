@@ -1,0 +1,298 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Tadabbur: Tafsīr Compared, Tajwīd and a Hifẓ Tracker</title>
+<meta name="theme-color" content="#F5F6F4">
+
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Deen Tools">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="icon" href="icon-192.png">
+<meta name="robots" content="noindex,follow">
+<link rel="canonical" href="https://www.mohammadsiddiqui.com/deen/tadabbur-tafsir-tajwid-hifz/">
+
+<style>:root{--t:#F5F6F4;--g:#2C6A4D}html,body{margin:0;background:var(--t)}.ab{position:sticky;top:0;z-index:999;display:flex;align-items:center;gap:10px;padding:calc(env(safe-area-inset-top,0px) + 8px) max(14px,env(safe-area-inset-left,0px)) 8px;background:rgba(245,246,244,.94);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border-bottom:1px solid #DCE0DD;font:600 15px/1.2 system-ui,-apple-system,"Segoe UI",sans-serif}.ab a{display:inline-flex;align-items:center;gap:5px;color:var(--g);text-decoration:none;font-weight:600;padding:7px 11px;margin:-7px -4px;border-radius:9px}.ab a:active{background:#E3F0E8}.ab span{color:#5B6265;font-weight:500;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}</style>
+</head>
+<body>
+<header class="ab"><a href="./">&lsaquo; Tools</a><span>Tadabbur</span><a href='/report?t=tadabbur-tafsir-tajwid-hifz' style='margin-left:auto;font-weight:500;font-size:14px;white-space:nowrap'>Report a mistake</a></header>
+<div class="dnt dnt-tadabbur-tafsir-tajwid-hifz" data-qv-root data-qv-keys="1:1,1:2,1:3,1:4,1:5,1:6,1:7,2:255,73:4,112:1,112:2,112:3,112:4">
+<style>
+@import url('fonts.css');
+.dnt.dnt-tadabbur-tafsir-tajwid-hifz{--bg:#F5F6F4; --surface:#FFFFFF; --ink:#15181A; --muted:#5B6265; --line:#DCE0DD;
+  --est:#2C6A4D; --est-soft:#E3F0E8; --sch:#8E6F24; --sch-soft:#F3ECDC; --weak:#9A4B1E; --weak-soft:#F7E9DF;
+  --kiswa:#141516; --on-kiswa:#F5F1E6;
+  --f-ui:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --f-ar:"Amiri","Geeza Pro","Traditional Arabic","Times New Roman",serif;
+  --f-num:"IBM Plex Mono",ui-monospace,Menlo,monospace;}
+.dnt.dnt-tadabbur-tafsir-tajwid-hifz *{box-sizing:border-box}
+.dnt.dnt-tadabbur-tafsir-tajwid-hifz [hidden]{display:none!important}
+.dnt.dnt-tadabbur-tafsir-tajwid-hifz{background:var(--bg);color:var(--ink);font-family:var(--f-ui);font-size:16px;line-height:1.55;
+  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.dnt.dnt-tadabbur-tafsir-tajwid-hifz .wrap{max-width:760px;margin:0 auto;padding-block:20px 64px}
+.dnt.dnt-tadabbur-tafsir-tajwid-hifz h1,.dnt.dnt-tadabbur-tafsir-tajwid-hifz h2,.dnt.dnt-tadabbur-tafsir-tajwid-hifz h3{text-wrap:balance;line-height:1.2;margin:0}
+.dnt.dnt-tadabbur-tafsir-tajwid-hifz p{margin:0}
+.dnt.dnt-tadabbur-tafsir-tajwid-hifz a{color:var(--accent)}
+.dnt.dnt-tadabbur-tafsir-tajwid-hifz button,.dnt.dnt-tadabbur-tafsir-tajwid-hifz input,.dnt.dnt-tadabbur-tafsir-tajwid-hifz select{font:inherit;color:inherit}
+.dnt.dnt-tadabbur-tafsir-tajwid-hifz :focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.dnt.dnt-tadabbur-tafsir-tajwid-hifz .mast{display:grid;gap:6px;padding-bottom:14px;border-bottom:1px solid var(--line)}
+.dnt.dnt-tadabbur-tafsir-tajwid-hifz .mast .row1{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap}
+.dnt.dnt-tadabbur-tafsir-tajwid-hifz .mast h1{font-size:1.6em;font-weight:700;letter-spacing:-.015em}
+.dnt.dnt-tadabbur-tafsir-tajwid-hifz .mast .ar{font-family:var(--f-ar);font-size:1.6em;color:var(--accent)}
+.dnt.dnt-tadabbur-tafsir-tajwid-hifz .mast .sub{color:var(--muted);font-size:.92em;max-width:62ch}
+.dnt.dnt-tadabbur-tafsir-tajwid-hifz .tabs{display:flex;gap:6px;flex-wrap:wrap;margin-top:16px}
+.dnt.dnt-tadabbur-tafsir-tajwid-hifz .tabs button{border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:7px 14px;cursor:pointer;font-size:.9em;font-weight:500}
+.dnt.dnt-tadabbur-tafsir-tajwid-hifz .tabs button[aria-pressed="true"]{background:var(--kiswa);border-color:var(--kiswa);color:var(--on-kiswa)}
+.dnt.dnt-tadabbur-tafsir-tajwid-hifz .legend{margin-top:14px;font-size:.84em;color:var(--muted);display:flex;gap:6px 12px;flex-wrap:wrap;align-items:center}
+.dnt.dnt-tadabbur-tafsir-tajwid-hifz .tag{display:inline-block;font-size:.66em;letter-spacing:.06em;text-transform:uppercase;font-weight:700;padding:2px 7px;border-radius:4px;vertical-align:1px;margin-right:4px;white-space:nowrap}
+.dnt.dnt-tadabbur-tafsir-tajwid-hifz .tag.est{background:var(--est-soft);color:var(--est)}
+.dnt.dnt-tadabbur-tafsir-tajwid-hifz .tag.sch{background:var(--sch-soft);color:var(--sch)}
+.dnt.dnt-tadabbur-tafsir-tajwid-hifz .tag.weak{background:var(--weak-soft);color:var(--weak)}
+.dnt.dnt-tadabbur-tafsir-tajwid-hifz .cite{font-size:.75em;color:var(--muted);white-space:nowrap}
+.dnt.dnt-tadabbur-tafsir-tajwid-hifz .cite a{color:var(--muted)}
+.dnt.dnt-tadabbur-tafsir-tajwid-hifz .card{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:14px 16px;display:grid;gap:10px;min-width:0}
+.dnt.dnt-tadabbur-tafsir-tajwid-hifz .card h2{font-size:1.1em;font-weight:600}
+.dnt.dnt-tadabbur-tafsir-tajwid-hifz .card h3{font-size:.95em;font-weight:600}
+.dnt.dnt-tadabbur-tafsir-tajwid-hifz .arname{font-family:var(--f-ar);font-size:1.25em;color:var(--accent);direction:rtl}
+.dnt.dnt-tadabbur-tafsir-tajwid-hifz .meta{color:var(--muted);font-size:.82em}
+.dnt.dnt-tadabbur-tafsir-tajwid-hifz .dua{border:1px solid var(--line);border-radius:10px;padding:12px;display:grid;gap:6px;background:var(--bg)}
+.dnt.dnt-tadabbur-tafsir-tajwid-hifz .dua .ar{font-family:var(--f-ar);font-size:1.4em;line-height:1.9;direction:rtl;text-align:right}
+.dnt.dnt-tadabbur-tafsir-tajwid-hifz .dua .tr{font-style:italic;color:var(--muted);font-size:.88em}
+.dnt.dnt-tadabbur-tafsir-tajwid-hifz .dua .en{font-size:.92em}
+.dnt.dnt-tadabbur-tafsir-tajwid-hifz .dua .src{font-size:.75em;color:var(--muted)}
+.dnt.dnt-tadabbur-tafsir-tajwid-hifz details.why{border-top:1px solid var(--line);padding-top:6px}
+.dnt.dnt-tadabbur-tafsir-tajwid-hifz details.why summary{cursor:pointer;color:var(--muted);font-size:.88em;padding:4px 0}
+.dnt.dnt-tadabbur-tafsir-tajwid-hifz details.why > div{display:grid;gap:8px;padding-top:8px;font-size:.92em}
+.dnt.dnt-tadabbur-tafsir-tajwid-hifz .note{font-size:.9em;border-left:3px solid var(--accent);padding:10px 12px;background:var(--accent-soft);border-radius:0 8px 8px 0}
+.dnt.dnt-tadabbur-tafsir-tajwid-hifz .grid{display:grid;gap:12px}
+.dnt.dnt-tadabbur-tafsir-tajwid-hifz .search{width:100%;border:1px solid var(--line);background:var(--surface);border-radius:10px;padding:10px 12px}
+.dnt.dnt-tadabbur-tafsir-tajwid-hifz .chip{border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:5px 11px;font-size:.82em;cursor:pointer}
+.dnt.dnt-tadabbur-tafsir-tajwid-hifz .chip[aria-pressed="true"]{border-color:var(--accent);background:var(--accent-soft)}
+.dnt.dnt-tadabbur-tafsir-tajwid-hifz .btn{border:0;border-radius:10px;padding:10px 14px;background:var(--kiswa);color:var(--on-kiswa);font-weight:600;cursor:pointer}
+.dnt.dnt-tadabbur-tafsir-tajwid-hifz .ghost{border:1px solid var(--line);background:var(--surface);border-radius:8px;padding:7px 12px;font-size:.85em;cursor:pointer}
+.dnt.dnt-tadabbur-tafsir-tajwid-hifz details.box{margin-top:22px;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:0 16px}
+.dnt.dnt-tadabbur-tafsir-tajwid-hifz details.box summary{cursor:pointer;padding:13px 0;font-weight:600}
+.dnt.dnt-tadabbur-tafsir-tajwid-hifz details.box > div{padding-bottom:14px;display:grid;gap:8px;font-size:.9em}
+.dnt.dnt-tadabbur-tafsir-tajwid-hifz ol.src{margin:0;padding-left:20px;display:grid;gap:3px;font-size:.84em}
+.dnt.dnt-tadabbur-tafsir-tajwid-hifz footer{margin-top:22px;color:var(--muted);font-size:.8em}
+.dnt.dnt-tadabbur-tafsir-tajwid-hifz .tblwrap{overflow-x:auto}
+.dnt.dnt-tadabbur-tafsir-tajwid-hifz table{border-collapse:collapse;width:100%;font-size:.9em}
+.dnt.dnt-tadabbur-tafsir-tajwid-hifz th,.dnt.dnt-tadabbur-tafsir-tajwid-hifz td{border-top:1px solid var(--line);padding:8px 8px 8px 0;vertical-align:top;text-align:left}
+.dnt.dnt-tadabbur-tafsir-tajwid-hifz th{font-size:.75em;letter-spacing:.05em;text-transform:uppercase;color:var(--muted);font-weight:600;border-top:0}
+.dnt.dnt-tadabbur-tafsir-tajwid-hifz .num{font-family:var(--f-num);font-variant-numeric:tabular-nums}
+@media (prefers-reduced-motion:reduce){.dnt.dnt-tadabbur-tafsir-tajwid-hifz *{transition:none!important;animation:none!important}}
+.dnt.dnt-tadabbur-tafsir-tajwid-hifz .qv-chip{font:inherit;font-size:inherit;color:var(--accent);background:var(--accent-soft);border:1px solid transparent;border-radius:5px;padding:0 5px;cursor:pointer;white-space:nowrap;font-family:var(--f-num);font-size:.92em}
+.dnt.dnt-tadabbur-tafsir-tajwid-hifz .qv-chip:hover,.dnt.dnt-tadabbur-tafsir-tajwid-hifz .qv-chip[aria-expanded="true"]{border-color:var(--accent)}
+.dnt.dnt-tadabbur-tafsir-tajwid-hifz .qv-box{position:relative;margin:10px 0;border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:8px;background:var(--surface);padding:12px 14px;display:grid;gap:8px;text-align:left;font-style:normal;font-weight:400}
+.dnt.dnt-tadabbur-tafsir-tajwid-hifz .qv-ar{font-family:var(--f-ar);font-size:1.45em;line-height:2.1;direction:rtl;text-align:right;color:var(--ink)}
+.dnt.dnt-tadabbur-tafsir-tajwid-hifz .qv-n{font-size:.75em;color:var(--accent)}
+.dnt.dnt-tadabbur-tafsir-tajwid-hifz .qv-en{font-size:.95em;line-height:1.6;color:var(--ink)}
+.dnt.dnt-tadabbur-tafsir-tajwid-hifz .qv-sn{color:var(--accent);font-size:.75em}
+.dnt.dnt-tadabbur-tafsir-tajwid-hifz .qv-src{font-size:.75em;color:var(--muted)}
+.dnt.dnt-tadabbur-tafsir-tajwid-hifz .qv-src a{color:var(--muted)}
+.dnt.dnt-tadabbur-tafsir-tajwid-hifz .qv-x{position:absolute;top:6px;left:8px;border:0;background:none;font-size:1.2em;line-height:1;color:var(--muted);cursor:pointer;padding:2px 6px}
+.dnt.dnt-tadabbur-tafsir-tajwid-hifz .qv-full{display:block}
+.dnt.dnt-tadabbur-tafsir-tajwid-hifz{--accent:#2F6A5C;--accent-soft:#E1EDE9;--gold:#A9782F;--gold-soft:#F1E4C8}
+.dnt.dnt-tadabbur-tafsir-tajwid-hifz .pp{display:flex;gap:6px;flex-wrap:wrap;margin:14px 0}
+.dnt.dnt-tadabbur-tafsir-tajwid-hifz .sch{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:10px;margin-top:12px}
+.dnt.dnt-tadabbur-tafsir-tajwid-hifz .sch .card .d{font-size:.75em;color:var(--muted)}
+.dnt.dnt-tadabbur-tafsir-tajwid-hifz .mtag{display:inline-block;font-size:.68em;font-weight:700;padding:2px 8px;border-radius:99px;background:var(--accent-soft);color:var(--accent);margin-right:4px}
+.dnt.dnt-tadabbur-tafsir-tajwid-hifz .etag{display:inline-block;font-size:.68em;font-weight:700;padding:2px 8px;border-radius:99px;background:var(--gold-soft);color:var(--gold)}
+.dnt.dnt-tadabbur-tafsir-tajwid-hifz .mk{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px;margin:12px 0}
+.dnt.dnt-tadabbur-tafsir-tajwid-hifz .mk div{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:10px 12px}
+.dnt.dnt-tadabbur-tafsir-tajwid-hifz .mk .l{font-family:var(--f-ar);font-size:1.3em;direction:rtl;letter-spacing:.1em}
+.dnt.dnt-tadabbur-tafsir-tajwid-hifz .rules{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:8px}
+.dnt.dnt-tadabbur-tafsir-tajwid-hifz .rules > div{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:10px 12px;display:grid;gap:4px;font-size:.88em}
+.dnt.dnt-tadabbur-tafsir-tajwid-hifz .rules .rl{font-family:var(--f-ar);font-size:1.2em;direction:rtl;color:var(--accent)}
+.dnt.dnt-tadabbur-tafsir-tajwid-hifz .rules .ex{font-family:var(--f-ar);font-size:1.15em;direction:rtl;background:var(--accent-soft);border-radius:6px;padding:0 8px;justify-self:end}
+.dnt.dnt-tadabbur-tafsir-tajwid-hifz .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:8px;margin:12px 0}
+.dnt.dnt-tadabbur-tafsir-tajwid-hifz .stats div{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:10px 12px}
+.dnt.dnt-tadabbur-tafsir-tajwid-hifz .stats b{display:block;font-family:var(--f-num);font-size:1.3em}
+.dnt.dnt-tadabbur-tafsir-tajwid-hifz .stats span{font-size:.75em;color:var(--muted)}
+.dnt.dnt-tadabbur-tafsir-tajwid-hifz .trk{height:6px;background:var(--line);border-radius:99px;overflow:hidden;margin-top:6px}
+.dnt.dnt-tadabbur-tafsir-tajwid-hifz .trk i{display:block;height:100%;background:var(--est)}
+.dnt.dnt-tadabbur-tafsir-tajwid-hifz .sl{border:1px solid var(--line);border-radius:12px;overflow:hidden;background:var(--surface)}
+.dnt.dnt-tadabbur-tafsir-tajwid-hifz .sr{border-top:1px solid var(--line)}
+.dnt.dnt-tadabbur-tafsir-tajwid-hifz .sr:first-child{border-top:0}
+.dnt.dnt-tadabbur-tafsir-tajwid-hifz .sh{display:grid;grid-template-columns:32px 1fr auto;gap:10px;align-items:center;padding:10px 12px}
+.dnt.dnt-tadabbur-tafsir-tajwid-hifz .sh .i{font-family:var(--f-num);font-size:.8em;color:var(--muted)}
+.dnt.dnt-tadabbur-tafsir-tajwid-hifz .sh .nm{min-width:0}
+.dnt.dnt-tadabbur-tafsir-tajwid-hifz .sh .nm b{font-size:.92em}
+.dnt.dnt-tadabbur-tafsir-tajwid-hifz .sh .nm .a{font-family:var(--f-ar);color:var(--gold);margin-left:6px}
+.dnt.dnt-tadabbur-tafsir-tajwid-hifz .sh .nm small{display:block;color:var(--muted);font-size:.75em}
+.dnt.dnt-tadabbur-tafsir-tajwid-hifz .tg{display:flex;border:1px solid var(--line);border-radius:99px;overflow:hidden}
+.dnt.dnt-tadabbur-tafsir-tajwid-hifz .tg button{border:0;background:var(--surface);padding:5px 8px;font-size:.72em;font-weight:700;cursor:pointer;color:var(--muted)}
+.dnt.dnt-tadabbur-tafsir-tajwid-hifz .tg button.on.n{background:var(--line);color:var(--ink)}
+.dnt.dnt-tadabbur-tafsir-tajwid-hifz .tg button.on.l{background:var(--gold);color:#fff}
+.dnt.dnt-tadabbur-tafsir-tajwid-hifz .tg button.on.m{background:var(--est);color:#fff}
+.dnt.dnt-tadabbur-tafsir-tajwid-hifz .sd{padding:0 12px 12px 54px;display:flex;gap:10px;flex-wrap:wrap;align-items:flex-end;font-size:.82em}
+.dnt.dnt-tadabbur-tafsir-tajwid-hifz .sd input{border:1px solid var(--line);background:var(--bg);border-radius:8px;padding:6px 8px}
+.dnt.dnt-tadabbur-tafsir-tajwid-hifz .due{display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--weak);margin-right:5px}
+@media (max-width:520px){.dnt.dnt-tadabbur-tafsir-tajwid-hifz .sd{padding-left:12px}}
+.dnt.dnt-tadabbur-tafsir-tajwid-hifz{--f-ui:inherit;--f-num:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;--f-ar:Amiri,'Traditional Arabic','Geeza Pro',serif;font-family:inherit;color:var(--ink);line-height:1.6;max-width:100%;overflow-wrap:break-word;background:none;padding:0}
+.dnt.dnt-tadabbur-tafsir-tajwid-hifz .wrap{max-width:none;margin:0;padding:0}
+.dnt.dnt-tadabbur-tafsir-tajwid-hifz h1:not(#_x),.dnt.dnt-tadabbur-tafsir-tajwid-hifz h2:not(#_x),.dnt.dnt-tadabbur-tafsir-tajwid-hifz h3:not(#_x){font-family:Lora,Georgia,serif;letter-spacing:0;margin:0}
+.dnt.dnt-tadabbur-tafsir-tajwid-hifz .card h2:not(#_x){font-size:1.15em}
+.dnt.dnt-tadabbur-tafsir-tajwid-hifz button{font-family:inherit}
+.dnt.dnt-tadabbur-tafsir-tajwid-hifz .dnt-kicker{font-size:.8em;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);font-weight:700;margin:0 0 .4em}
+.dnt.dnt-tadabbur-tafsir-tajwid-hifz .dnt-karab{font-family:var(--f-ar);letter-spacing:0;text-transform:none;font-size:1.3em;font-weight:400}
+.dnt.dnt-tadabbur-tafsir-tajwid-hifz .dnt-lede{font-family:Lora,Georgia,serif;font-size:1.12em;line-height:1.6;margin:0 0 1em}
+.dnt.dnt-tadabbur-tafsir-tajwid-hifz p{margin:0}
+.dnt.dnt-tadabbur-tafsir-tajwid-hifz footer{margin-top:22px}
+</style>
+<p class="dnq-start" style="margin:0 0 18px;padding:9px 14px;border:1px solid rgba(30,107,82,.28);border-left:3px solid #1e6b52;border-radius:3px;background:rgba(30,107,82,.05);font-size:15px;line-height:1.5">New to the Qur'an? Start with <a href="https://www.mohammadsiddiqui.com/deen/the-quran/" style="color:#1e6b52;font-weight:600">The Qur'an: What It Is, How It Came Down, and How It Was Kept</a>, then read <a href="https://www.mohammadsiddiqui.com/deen/prophet-muhammad/" style="color:#1e6b52;font-weight:600">Muhammad ﷺ: A Life</a>. All articles: <a href="https://www.mohammadsiddiqui.com/deen/deen/" style="color:#1e6b52;font-weight:600">Deen: Start Here</a>.</p>
+<div class="wrap">
+  <p class="dnt-kicker">Deen · Interactive · <span lang='ar' class='dnt-karab'>تَدَبُّر</span></p><p class="dnt-lede">Three tools for living with the Qur'an. See how six great commentators read the same passage, keep the rules of recitation to hand, and track the sūrahs you are memorising. Your hifẓ progress is saved on your own device.</p>
+
+  <div class="tabs" id="tabs">
+    <button type="button" data-t="tafsir" aria-pressed="true">Tafsīr compared</button>
+    <button type="button" data-t="tajwid" aria-pressed="false">Tajwīd</button>
+    <button type="button" data-t="hifz" aria-pressed="false">Hifẓ tracker</button>
+  </div>
+
+  <section id="p-tafsir" style="margin-top:14px">
+    <p>Six commentaries, six methods, from al-Ṭabarī's reports from the early generations to al-Saʿdī's plain reading. The cards summarise each scholar's approach to the passage; they are not translations of his words.</p>
+    <div class="pp" id="pp"></div>
+    <div id="pv"></div>
+    <div class="sch" id="sch"></div>
+    <p class="note" style="margin-top:12px">For anything you would rely on, read the full tafsīr. Ibn Kathīr's is on quran.com in English; altafsir.com has the Arabic of all six.</p>
+  </section>
+
+  <section id="p-tajwid" style="margin-top:14px" hidden>
+    <p>Tajwīd is reciting each letter from its place, with its qualities, and changing sounds where letters meet, as the Qur'an was taught. This is a written reference: learn the sounds by listening and reciting to a teacher. <span class="tag est">Qur'an</span> “Recite the Qur'an in a measured way” <span class="vref">73:4</span>.</p>
+    <h2 style="font-size:1.05em;margin:16px 0 4px">Where the letters come from (makhārij)</h2>
+    <div class="mk" id="mk"></div>
+    <div id="rb" class="grid"></div>
+  </section>
+
+  <section id="p-hifz" style="margin-top:14px" hidden>
+    <p>Mark each sūrah as not started, learning or memorised, and log when you last revised it. Anything memorised and not revised for two weeks is flagged. <span class="tag est">Sunna</span> “Keep revising the Qur'an, for it escapes faster than camels from their hobbles” <span class="cite" data-h="B5033"></span>.</p>
+    <div class="stats" id="stats"></div>
+    <div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:10px"><input class="search" id="hq" type="search" placeholder="Search a sūrah" style="flex:1;min-width:160px"><div class="chips" id="hf" style="display:flex;gap:6px;flex-wrap:wrap"></div></div>
+    <div class="sl" id="sl"></div>
+    <p class="meta" style="margin-top:8px" id="hsave"></p>
+  </section>
+
+  <details class="box">
+    <summary>Sources</summary>
+    <div>
+      <p>Qur'an: Arabic and Dr Mustafa Khattab's English via quran.com. Hadith: sunnah.com. Scholar summaries are my own, from the tafsīrs named on each card. Tajwīd rules follow the recitation of Ḥafṣ from ʿĀṣim.</p>
+      <ol class="src" id="srcs"></ol>
+    </div>
+  </details>
+  <footer>A study aid. For recitation and memorisation, nothing replaces a teacher.</footer>
+</div>
+<aside class="dn-fix" style="margin:28px 0;padding:14px 16px;border:1px solid rgba(0,0,0,.14);border-left:3px solid #8a6a10;border-radius:4px;background:rgba(138,106,16,.05);font-size:15px;line-height:1.55"><strong>Spotted a mistake, or know a better source?</strong> I check and correct these pages when readers point things out. Please open a <a href="https://github.com/sarge-siddiqui/deen-tools/issues/new?title=Correction%3A%20Tadabbur%3A%20Tafs%C4%ABr%20Compared%2C%20Tajw%C4%ABd%20and%20a%20Hif%E1%BA%93%20Tracker" style="color:#8a6a10;text-decoration:underline">GitHub issue</a> with the passage, what you think is wrong, and your source (Qur'an reference, hadith with collection and number, or a book with page).</aside>
+<div class="dn-related" style="margin:24px 0;padding:14px 16px;border-top:2px solid rgba(30,107,82,.25);font-size:15px;line-height:1.55"><p style="margin:0 0 6px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;font-size:13px;color:#1e6b52">Related reading</p><ul style="margin:0;padding-left:18px"><li style="margin:4px 0"><a href="https://www.mohammadsiddiqui.com/deen/the-quran/" style="color:#1e6b52">The Qur'an: What It Is, How It Came Down, and How It Was Kept</a></li><li style="margin:4px 0"><a href='/quranic-arabic-roots' style='color:#1e6b52'>Qur'anic Arabic Roots: Words, Patterns and Phrases</a></li><li style="margin:4px 0"><a href="https://www.mohammadsiddiqui.com/deen/deen/" style="color:#1e6b52">Deen: Start Here</a>, every article and tool</li></ul></div>
+<script type="application/json" id="qv-data">{"1:1":["بِسْمِ ٱللَّهِ ٱلرَّحْمَـٰنِ ٱلرَّحِيمِ","In the Name of Allah, the Most Compassionate, Most Merciful."],"1:2":["ٱلْحَمْدُ لِلَّهِ رَبِّ ٱلْعَـٰلَمِينَ","All praise is for Allah, Lord of all worlds,"],"1:3":["ٱلرَّحْمَـٰنِ ٱلرَّحِيمِ","the Most Compassionate, Most Merciful,"],"1:4":["مَـٰلِكِ يَوْمِ ٱلدِّينِ","Master of the Day of Judgment."],"1:5":["إِيَّاكَ نَعْبُدُ وَإِيَّاكَ نَسْتَعِينُ","You ˹alone˺ we worship and You ˹alone˺ we ask for help."],"1:6":["ٱهْدِنَا ٱلصِّرَٰطَ ٱلْمُسْتَقِيمَ","Guide us along the Straight Path,"],"1:7":["صِرَٰطَ ٱلَّذِينَ أَنْعَمْتَ عَلَيْهِمْ غَيْرِ ٱلْمَغْضُوبِ عَلَيْهِمْ وَلَا ٱلضَّآلِّينَ","the Path of those You have blessed, not those You are displeased with, or those who are astray."],"2:255":["ٱللَّهُ لَآ إِلَـٰهَ إِلَّا هُوَ ٱلْحَىُّ ٱلْقَيُّومُ ۚ لَا تَأْخُذُهُۥ سِنَةٌ وَلَا نَوْمٌ ۚ لَّهُۥ مَا فِى ٱلسَّمَـٰوَٰتِ وَمَا فِى ٱلْأَرْضِ ۗ مَن ذَا ٱلَّذِى يَشْفَعُ عِندَهُۥٓ إِلَّا بِإِذْنِهِۦ ۚ يَعْلَمُ مَا بَيْنَ أَيْدِيهِمْ وَمَا خَلْفَهُمْ ۖ وَلَا يُحِيطُونَ بِشَىْءٍ مِّنْ عِلْمِهِۦٓ إِلَّا بِمَا شَآءَ ۚ وَسِعَ كُرْسِيُّهُ ٱلسَّمَـٰوَٰتِ وَٱلْأَرْضَ ۖ وَلَا يَـُٔودُهُۥ حِفْظُهُمَا ۚ وَهُوَ ٱلْعَلِىُّ ٱلْعَظِيمُ","Allah! There is no god ˹worthy of worship˺ except Him, the Ever-Living, All-Sustaining. Neither drowsiness nor sleep overtakes Him. To Him belongs whatever is in the heavens and whatever is on the earth. Who could possibly intercede with Him without His permission? He ˹fully˺ knows what is ahead of them and what is behind them, but no one can grasp any of His knowledge, except what He wills ˹to reveal˺. His Seat encompasses the heavens and the earth, and the preservation of both does not tire Him. For He is the Most High, the Greatest."],"73:4":["أَوْ زِدْ عَلَيْهِ وَرَتِّلِ ٱلْقُرْءَانَ تَرْتِيلًا","or a little more, and recite the Quran ˹properly˺ in a measured way."],"112:1":[" قُلْ هُوَ ٱللَّهُ أَحَدٌ","Say, ˹O Prophet,˺ “He is Allah, One ˹and Indivisible˺;"],"112:2":["ٱللَّهُ ٱلصَّمَدُ","Allah, the Sustainer ˹needed by all˺."],"112:3":["لَمْ يَلِدْ وَلَمْ يُولَدْ","He has never had offspring, nor was He born."],"112:4":["وَلَمْ يَكُن لَّهُۥ كُفُوًا أَحَدٌۢ","And there is none comparable to Him.”"]}</script>
+<script>
+(function(){
+const $=id=>document.getElementById(id);
+const H={B4474:["bukhari",4474,"Bukhārī 4474"],M810:["muslim",810,"Muslim 810"],B5013:["bukhari",5013,"Bukhārī 5013"],B5033:["bukhari",5033,"Bukhārī 5033"]};
+const hl=k=>{const h=H[k];return `<a href="https://sunnah.com/${h[0]}:${h[1]}">${h[2]}</a>`};
+document.querySelectorAll(".cite[data-h]").forEach(e=>e.innerHTML=hl(e.dataset.h));
+const TABS=["tafsir","tajwid","hifz"];let tab="tafsir";try{tab=localStorage.getItem("dn-tad-tab")||"tafsir"}catch(e){}
+function showTab(){if(!TABS.includes(tab))tab="tafsir";document.querySelectorAll("#tabs button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.t===tab));TABS.forEach(k=>$("p-"+k).hidden=k!==tab);try{localStorage.setItem("dn-tad-tab",tab)}catch(e){}}
+$("tabs").addEventListener("click",e=>{const b=e.target.closest("button[data-t]");if(!b)return;tab=b.dataset.t;showTab()});
+/* tafsir */
+const SC=[["tabari","al-Ṭabarī","d. 310 AH / 923 CE","Jāmiʿ al-Bayān","Reports from the early generations","Early"],["zam","al-Zamakhsharī","d. 538 AH / 1144 CE","al-Kashshāf","Language and rhetoric","Classical"],["razi","Fakhr al-Dīn al-Rāzī","d. 606 AH / 1210 CE","Mafātīḥ al-Ghayb","Theology and reasoning","Classical"],["qurtubi","al-Qurṭubī","d. 671 AH / 1273 CE","al-Jāmiʿ li-Aḥkām al-Qurʾān","Law","Medieval"],["ik","Ibn Kathīr","d. 774 AH / 1373 CE","Tafsīr al-Qurʾān al-ʿAẓīm","Hadith-centred","Late medieval"],["sadi","al-Saʿdī","d. 1376 AH / 1956 CE","Taysīr al-Karīm al-Raḥmān","Plain and practical","Modern"]];
+const PS=[
+ {id:"fatiha",t:"Al-Fātiḥah",v:"1:1-7",virtue:`The greatest sūrah in the Qur'an, ${hl("B4474")}.`,k:{
+  tabari:"Sets out the range of early reports on what “the straight path” means (the Qur'an, Islam, the way of the Prophet ﷺ and his two Companions) and on who “those who earned anger” and “those astray” are, which the early generations generally read as the Jews and the Christians, then gives his preferred reading.",
+  zam:"Looks at how the sūrah is built: why it opens with praise rather than a request, and how putting the object first in “You alone we worship” restricts worship and help-seeking to Allah alone. “The straight path” is one definite path, not “a” path.",
+  razi:"Reads it clause by clause as a compact creed: what “Lord of the worlds” implies, why Lordship gives Allah alone the right to worship, and why the sūrah moves from His names to the request for guidance, the order sound belief should follow.",
+  qurtubi:"Treats it partly as a starting point for the law of prayer: whether reciting it is required in every rakʿah, what happens if it is left out, and whether the basmala is part of it and said aloud.",
+  ik:"Gathers the hadith: the greatest sūrah, a required part of every valid prayer, and reports explaining the two groups as those who had knowledge and did not act on it, and those who acted without knowledge.",
+  sadi:"Reads it as a short course for the heart: praise leading to love, “Master of the Day of Judgement” leading to hope with fear, and worship joined with seeking help, because no act of worship succeeds without Allah's help."}},
+ {id:"kursi",t:"Āyat al-Kursī",v:"2:255",virtue:`The greatest verse in the Qur'an, ${hl("M810")}.`,k:{
+  tabari:"Brings the early reports on what the Kursī is: some describe it as a footstool distinct from the Throne, others read it as Allah's knowledge or rule. He leans to the reports that take it literally.",
+  zam:"Shows how each clause argues for Allah's uniqueness, life without sleep, knowledge without limit, power without effort, and reads the Kursī as a figure for His dominion, in line with his approach to such language.",
+  razi:"Takes each phrase as a separate proof of Allah's perfection, answering philosophical objections one by one before affirming the plain meaning.",
+  qurtubi:"Notes its virtue and its recitation after each prayer and before sleep, and surveys the debate over the Kursī while giving weight to reports that it is a real, created thing whose nature Allah knows.",
+  ik:"Centres the hadith, including the report that the heavens and earth beside the Kursī are like a ring thrown in a desert, and reads the verse's statements about Allah as a summary of tawḥīd.",
+  sadi:"Walks through it as a description of Allah meant to move the heart: free of all need, knowing everything while creation knows only what He allows, holding up the heavens without tiring."}},
+ {id:"ikhlas",t:"Al-Ikhlāṣ",v:"112:1-4",virtue:`Equal to a third of the Qur'an, ${hl("B5013")}.`,k:{
+  tabari:"Explains it as the answer to people who asked the Prophet ﷺ about Allah's lineage, and gathers the meanings given for al-Ṣamad: the One turned to in every need, who needs no food or drink, perfect in every attribute. He prefers the One on whom all depend while He depends on none.",
+  zam:"Weighs aḥad against wāḥid and the sūrah's tight shape, four short clauses that each deny or affirm, as a linguistically compact declaration of oneness.",
+  razi:"Reads it as closing every door to shirk in turn: partners, a son, being born, and any likeness to creation.",
+  qurtubi:"Discusses why it equals a third of the Qur'an (the Qur'an's three themes being law, stories and promises, and Allah's oneness) and the meanings of al-Ṣamad.",
+  ik:"Gathers the hadith on its virtue and on Allah as the One who neither eats nor drinks and has no equal.",
+  sadi:"Reads it as the essence of tawḥīd that any believer can hold on to: Allah's oneness in Himself, His names, attributes and acts."}}
+];
+let cur="fatiha";
+function drawT(){const p=PS.find(x=>x.id===cur);$("pp").innerHTML=PS.map(x=>`<button type="button" class="chip" data-p="${x.id}" aria-pressed="${x.id===cur}">${x.t} <span class="meta">${x.v}</span></button>`).join("");
+ $("pv").innerHTML=`<div class="qv-full" data-v="${p.v}"></div><p class="meta">${p.virtue}</p>`;
+ $("sch").innerHTML=SC.map(s=>`<article class="card"><div style="display:flex;justify-content:space-between;gap:8px;align-items:baseline"><h3>${s[1]}</h3><span class="d">${s[2]}</span></div><p><span class="mtag">${s[4]}</span><span class="etag">${s[5]}</span></p><p class="meta"><i>${s[3]}</i></p><p style="font-size:.92em">${p.k[s[0]]}</p></article>`).join("")}
+$("pp").addEventListener("click",e=>{const b=e.target.closest("button[data-p]");if(!b)return;cur=b.dataset.p;drawT()});
+/* tajwid */
+const MK=[["Al-Jawf","the open mouth and throat","ا و ي","the long vowels"],["Al-Ḥalq","the throat","ء ه ع ح غ خ",""],["Al-Lisān","the tongue","ق ك ج ش ي ض ل ن ر ط د ت ص س ز ث ذ ظ",""],["Al-Shafatān","the lips","ف و ب م",""],["Al-Khayshūm","the nose","ن م","the nasal sound (ghunnah)"]];
+$("mk").innerHTML=MK.map(m=>`<div><b>${m[0]}</b> <span class="meta">${m[1]}</span><p class="l" lang="ar">${m[2]}</p>${m[3]?`<p class="meta">${m[3]}</p>`:""}</div>`).join("");
+const R=[["Nūn sākinah and tanwīn","Four rules, decided by the letter that follows",[["Iẓhār: clear","ء ه ع ح غ خ","Pronounce the nūn clearly.","مَنْ آمَنَ"],["Idghām with ghunnah","ي ن م و","Merge into the next letter, keeping the nasal sound.","مَن يَعْمَلْ"],["Idghām without ghunnah","ل ر","Merge completely, no nasal sound.","مِن رَّبِّهِمْ"],["Iqlāb: turning","ب","The nūn becomes a light mīm with ghunnah.","أَنۢبِئْهُم"],["Ikhfāʾ: hiding","the other 15 letters","Half-hidden, with a light ghunnah.","مِنكُمْ"]]],
+["Mīm sākinah","Three rules",[["Ikhfāʾ shafawī","ب","Lips lightly closed, with ghunnah.","تَرْمِيهِم بِحِجَارَةٍ"],["Idghām shafawī","م","Merge into the next mīm, with ghunnah.","لَهُم مَّا"],["Iẓhār shafawī","every other letter","Pronounce the mīm clearly.","أَنتُمْ وَآبَاؤُكُمْ"]]],
+["Qalqalah","An echo on five letters when they carry a sukūn: قُطْبُ جَدٍّ",[["The letters","ق ط ب ج د","When one of these is still (sākin), it bounces lightly.",""],["Minor","","In the middle of a word.","يَجْعَلُونَ"],["Major","","At the end of a word where you stop.","الْفَلَقْ"]]]];
+const MADD=[["Natural (aṣlī)","A long vowel with no hamzah or sukūn after it","2 counts"],["Joined (muttaṣil)","Followed by a hamzah in the same word","4 or 5"],["Separate (munfaṣil)","Ends a word; the next word starts with a hamzah","4 or 5 (2 is also read)"],["Necessary (lāzim)","Followed by a permanent sukūn or shaddah","6"],["At a stop (ʿāriḍ)","Before the last letter when you stop on it","2, 4 or 6"]];
+$("rb").innerHTML=R.map(r=>`<article class="card"><h3>${r[0]}</h3><p class="meta">${r[1]}</p><div class="rules">${r[2].map(x=>`<div><b>${x[0]}</b>${x[1]?`<span class="rl" lang="ar">${x[1]}</span>`:""}<span>${x[2]}</span>${x[3]?`<span class="ex" lang="ar">${x[3]}</span>`:""}</div>`).join("")}</div></article>`).join("")+
+`<article class="card"><h3>Madd: lengthening</h3><p class="meta">The long vowels ا و ي are held for a number of counts.</p><div class="tblwrap"><table><thead><tr><th>Type</th><th>When</th><th>Counts</th></tr></thead><tbody>${MADD.map(m=>`<tr><td>${m[0]}</td><td>${m[1]}</td><td class="num">${m[2]}</td></tr>`).join("")}</tbody></table></div></article>
+<article class="card"><h3>Heavy and light letters</h3><p><b>Always heavy:</b> <span class="rl" lang="ar" style="font-family:var(--f-ar);font-size:1.2em">خ ص ض غ ط ق ظ</span></p><p><b>Rāʾ:</b> heavy with fatḥah or ḍammah, light with kasrah.</p><p><b>The lām of Allah:</b> heavy after fatḥah or ḍammah, light after kasrah.</p><p class="meta">A nūn or mīm with shaddah always carries ghunnah of about two counts.</p></article>`;
+/* hifz */
+const SU=[[1, "الفاتحة", "Al-Fātiḥah", "The Opening", 7, "M"], [2, "البقرة", "Al-Baqarah", "The Cow", 286, "D"], [3, "آل عمران", "Āl ʿImrān", "The Family of ʿImrān", 200, "D"], [4, "النساء", "An-Nisāʾ", "The Women", 176, "D"], [5, "المائدة", "Al-Māʾidah", "The Table", 120, "D"], [6, "الأنعام", "Al-Anʿām", "The Cattle", 165, "M"], [7, "الأعراف", "Al-Aʿrāf", "The Heights", 206, "M"], [8, "الأنفال", "Al-Anfāl", "The Spoils of War", 75, "D"], [9, "التوبة", "At-Tawbah", "Repentance", 129, "D"], [10, "يونس", "Yūnus", "Jonah", 109, "M"], [11, "هود", "Hūd", "Hūd", 123, "M"], [12, "يوسف", "Yūsuf", "Joseph", 111, "M"], [13, "الرعد", "Ar-Raʿd", "The Thunder", 43, "D"], [14, "ابراهيم", "Ibrāhīm", "Abraham", 52, "M"], [15, "الحجر", "Al-Ḥijr", "The Rocky Tract", 99, "M"], [16, "النحل", "An-Naḥl", "The Bees", 128, "M"], [17, "الإسراء", "Al-Isrāʾ", "The Night Journey", 111, "M"], [18, "الكهف", "Al-Kahf", "The Cave", 110, "M"], [19, "مريم", "Maryam", "Mary", 98, "M"], [20, "طه", "Ṭā Hā", "Ṭā Hā", 135, "M"], [21, "الأنبياء", "Al-Anbiyāʾ", "The Prophets", 112, "M"], [22, "الحج", "Al-Ḥajj", "The Pilgrimage", 78, "D"], [23, "المؤمنون", "Al-Muʾminūn", "The Believers", 118, "M"], [24, "النور", "An-Nūr", "The Light", 64, "D"], [25, "الفرقان", "Al-Furqān", "The Criterion", 77, "M"], [26, "الشعراء", "Ash-Shuʿarāʾ", "The Poets", 227, "M"], [27, "النمل", "An-Naml", "The Ants", 93, "M"], [28, "القصص", "Al-Qaṣaṣ", "The Stories", 88, "M"], [29, "العنكبوت", "Al-ʿAnkabūt", "The Spider", 69, "M"], [30, "الروم", "Ar-Rūm", "The Romans", 60, "M"], [31, "لقمان", "Luqmān", "Luqmān", 34, "M"], [32, "السجدة", "As-Sajdah", "The Prostration", 30, "M"], [33, "الأحزاب", "Al-Aḥzāb", "The Clans", 73, "D"], [34, "سبأ", "Sabaʾ", "Sheba", 54, "M"], [35, "فاطر", "Fāṭir", "The Originator", 45, "M"], [36, "يس", "Yā Sīn", "Yā Sīn", 83, "M"], [37, "الصافات", "Aṣ-Ṣāffāt", "Those Ranged in Ranks", 182, "M"], [38, "ص", "Ṣād", "Ṣād", 88, "M"], [39, "الزمر", "Az-Zumar", "The Crowds", 75, "M"], [40, "غافر", "Ghāfir", "The Forgiver", 85, "M"], [41, "فصلت", "Fuṣṣilat", "Explained in Detail", 54, "M"], [42, "الشورى", "Ash-Shūrā", "The Consultation", 53, "M"], [43, "الزخرف", "Az-Zukhruf", "The Gold Adornments", 89, "M"], [44, "الدخان", "Ad-Dukhān", "The Smoke", 59, "M"], [45, "الجاثية", "Al-Jāthiyah", "The Kneeling", 37, "M"], [46, "الأحقاف", "Al-Aḥqāf", "The Dunes", 35, "M"], [47, "محمد", "Muḥammad", "Muḥammad", 38, "D"], [48, "الفتح", "Al-Fatḥ", "The Victory", 29, "D"], [49, "الحجرات", "Al-Ḥujurāt", "The Private Chambers", 18, "D"], [50, "ق", "Qāf", "Qāf", 45, "M"], [51, "الذاريات", "Adh-Dhāriyāt", "The Winnowing Winds", 60, "M"], [52, "الطور", "Aṭ-Ṭūr", "The Mount", 49, "M"], [53, "النجم", "An-Najm", "The Star", 62, "M"], [54, "القمر", "Al-Qamar", "The Moon", 55, "M"], [55, "الرحمن", "Ar-Raḥmān", "The Most Merciful", 78, "D"], [56, "الواقعة", "Al-Wāqiʿah", "The Inevitable", 96, "M"], [57, "الحديد", "Al-Ḥadīd", "Iron", 29, "D"], [58, "المجادلة", "Al-Mujādilah", "The Pleading Woman", 22, "D"], [59, "الحشر", "Al-Ḥashr", "The Gathering", 24, "D"], [60, "الممتحنة", "Al-Mumtaḥanah", "The Examined One", 13, "D"], [61, "الصف", "Aṣ-Ṣaff", "The Ranks", 14, "D"], [62, "الجمعة", "Al-Jumuʿah", "Friday", 11, "D"], [63, "المنافقون", "Al-Munāfiqūn", "The Hypocrites", 11, "D"], [64, "التغابن", "At-Taghābun", "Mutual Loss and Gain", 18, "D"], [65, "الطلاق", "Aṭ-Ṭalāq", "Divorce", 12, "D"], [66, "التحريم", "At-Taḥrīm", "The Prohibition", 12, "D"], [67, "الملك", "Al-Mulk", "The Sovereignty", 30, "M"], [68, "القلم", "Al-Qalam", "The Pen", 52, "M"], [69, "الحاقة", "Al-Ḥāqqah", "The Inevitable Reality", 52, "M"], [70, "المعارج", "Al-Maʿārij", "The Ascending Stairways", 44, "M"], [71, "نوح", "Nūḥ", "Noah", 28, "M"], [72, "الجن", "Al-Jinn", "The Jinn", 28, "M"], [73, "المزمل", "Al-Muzzammil", "The Enshrouded One", 20, "M"], [74, "المدثر", "Al-Muddaththir", "The Cloaked One", 56, "M"], [75, "القيامة", "Al-Qiyāmah", "The Resurrection", 40, "M"], [76, "الانسان", "Al-Insān", "Man", 31, "D"], [77, "المرسلات", "Al-Mursalāt", "Those Sent Forth", 50, "M"], [78, "النبأ", "An-Nabaʾ", "The Announcement", 40, "M"], [79, "النازعات", "An-Nāziʿāt", "Those Who Drag Forth", 46, "M"], [80, "عبس", "ʿAbasa", "He Frowned", 42, "M"], [81, "التكوير", "At-Takwīr", "The Overthrowing", 29, "M"], [82, "الانفطار", "Al-Infiṭār", "The Cleaving", 19, "M"], [83, "المطففين", "Al-Muṭaffifīn", "Defrauding", 36, "M"], [84, "الانشقاق", "Al-Inshiqāq", "The Splitting", 25, "M"], [85, "البروج", "Al-Burūj", "The Mansions of the Stars", 22, "M"], [86, "الطارق", "Aṭ-Ṭāriq", "The Nightcomer", 17, "M"], [87, "الأعلى", "Al-Aʿlā", "The Most High", 19, "M"], [88, "الغاشية", "Al-Ghāshiyah", "The Overwhelming", 26, "M"], [89, "الفجر", "Al-Fajr", "The Dawn", 30, "M"], [90, "البلد", "Al-Balad", "The City", 20, "M"], [91, "الشمس", "Ash-Shams", "The Sun", 15, "M"], [92, "الليل", "Al-Layl", "The Night", 21, "M"], [93, "الضحى", "Aḍ-Ḍuḥā", "The Morning Hours", 11, "M"], [94, "الشرح", "Ash-Sharḥ", "The Relief", 8, "M"], [95, "التين", "At-Tīn", "The Fig", 8, "M"], [96, "العلق", "Al-ʿAlaq", "The Clot", 19, "M"], [97, "القدر", "Al-Qadr", "The Decree", 5, "M"], [98, "البينة", "Al-Bayyinah", "The Clear Proof", 8, "D"], [99, "الزلزلة", "Az-Zalzalah", "The Earthquake", 8, "D"], [100, "العاديات", "Al-ʿĀdiyāt", "The Courser", 11, "M"], [101, "القارعة", "Al-Qāriʿah", "The Calamity", 11, "M"], [102, "التكاثر", "At-Takāthur", "Competition", 8, "M"], [103, "العصر", "Al-ʿAṣr", "Time", 3, "M"], [104, "الهمزة", "Al-Humazah", "The Slanderer", 9, "M"], [105, "الفيل", "Al-Fīl", "The Elephant", 5, "M"], [106, "قريش", "Quraysh", "Quraysh", 4, "M"], [107, "الماعون", "Al-Māʿūn", "Assistance", 7, "M"], [108, "الكوثر", "Al-Kawthar", "Abundance", 3, "M"], [109, "الكافرون", "Al-Kāfirūn", "The Disbelievers", 6, "M"], [110, "النصر", "An-Naṣr", "Divine Support", 3, "D"], [111, "المسد", "Al-Masad", "The Palm Fibre", 5, "M"], [112, "الإخلاص", "Al-Ikhlāṣ", "Sincerity", 4, "M"], [113, "الفلق", "Al-Falaq", "The Daybreak", 5, "M"], [114, "الناس", "An-Nās", "Mankind", 6, "M"]];
+const TOT=SU.reduce((a,s)=>a+s[4],0);
+let PG={};try{PG=JSON.parse(localStorage.getItem("dn-hifz")||"{}")}catch(e){}
+let fil="all",q="",open=null;
+const ds=s=>{if(!s)return Infinity;const d=new Date(s+"T00:00:00");return isNaN(d)?Infinity:Math.floor((Date.now()-d)/864e5)};
+const E=n=>PG[n]||{s:"n",r:null};
+const isDue=e=>e.s==="m"&&ds(e.r)>14;
+function saveH(){try{localStorage.setItem("dn-hifz",JSON.stringify(PG));$("hsave").textContent="Saved on this device."}catch(e){$("hsave").textContent="This browser is not saving: your changes last for this visit only."}}
+function drawH(){
+ let c={n:0,l:0,m:0},ay=0,due=0;SU.forEach(s=>{const e=E(s[0]);c[e.s]++;if(e.s==="m")ay+=s[4];if(isDue(e))due++});
+ $("stats").innerHTML=`<div><b>${c.m} / 114</b><span>sūrahs memorised</span><div class="trk"><i style="width:${(ay/TOT*100).toFixed(1)}%"></i></div></div><div><b>${c.l}</b><span>learning</span></div><div><b>${ay.toLocaleString()}</b><span>of ${TOT.toLocaleString()} verses</span></div><div><b style="color:${due?"var(--weak)":"inherit"}">${due}</b><span>due for revision</span></div>`;
+ $("hf").innerHTML=[["all","All"],["n","Not started"],["l","Learning"],["m","Memorised"],["due","Due"]].map(f=>`<button type="button" class="chip" data-f="${f[0]}" aria-pressed="${f[0]===fil}">${f[1]}</button>`).join("");
+ const ql=q.trim().toLowerCase();
+ $("sl").innerHTML=SU.filter(s=>{const e=E(s[0]);if(fil==="due"&&!isDue(e))return false;if(fil!=="all"&&fil!=="due"&&e.s!==fil)return false;return !ql||s[2].toLowerCase().includes(ql)||s[3].toLowerCase().includes(ql)||String(s[0])===ql}).map(s=>{const e=E(s[0]);return `<div class="sr"><div class="sh"><span class="i">${s[0]}</span><button type="button" class="nm" data-o="${s[0]}" style="border:0;background:none;text-align:left;cursor:pointer;padding:0;color:inherit">${isDue(e)?'<span class="due" title="Due for revision"></span>':""}<b>${s[2]}</b><span class="a" lang="ar">${s[1]}</span><small>${s[3]} · ${s[4]} verses · ${s[5]==="M"?"Makkan":"Madinan"}</small></button><span class="tg">${[["n","–"],["l","~"],["m","✓"]].map(t=>`<button type="button" class="${t[0]}${e.s===t[0]?" on":""}" data-s="${s[0]}" data-v="${t[0]}" aria-label="${{n:"Not started",l:"Learning",m:"Memorised"}[t[0]]}: ${s[2]}">${t[1]}</button>`).join("")}</span></div>${open===s[0]?`<div class="sd"><label>Last revised <input type="date" data-r="${s[0]}" value="${e.r||""}"></label><button type="button" class="ghost" data-today="${s[0]}">Revised today</button></div>`:""}</div>`}).join("")||`<p class="meta" style="padding:12px">No sūrah matches.</p>`;
+}
+$("hf").addEventListener("click",e=>{const b=e.target.closest("button[data-f]");if(!b)return;fil=b.dataset.f;drawH()});
+$("hq").addEventListener("input",e=>{q=e.target.value;drawH()});
+$("sl").addEventListener("click",e=>{const t=e.target.closest("button[data-v]");if(t){const n=+t.dataset.s,e2=E(n);e2.s=t.dataset.v;if(e2.s==="m"&&!e2.r)e2.r=new Date().toISOString().slice(0,10);PG[n]=e2;saveH();drawH();return}
+ const o=e.target.closest("button[data-o]");if(o){const n=+o.dataset.o;open=open===n?null:n;drawH();return}
+ const td=e.target.closest("button[data-today]");if(td){const n=+td.dataset.today,e2=E(n);e2.r=new Date().toISOString().slice(0,10);PG[n]=e2;saveH();drawH()}});
+$("sl").addEventListener("change",e=>{const i=e.target.closest("input[data-r]");if(!i)return;const n=+i.dataset.r,e2=E(n);e2.r=i.value||null;PG[n]=e2;saveH();drawH()});
+$("srcs").innerHTML=Object.keys(H).map(k=>`<li>${hl(k)}</li>`).join("");
+showTab();drawT();drawH();
+})();
+</script>
+<script>(function(){
+/* Qur'an verses: Arabic (Uthmani) and Khattab's English, embedded at build time from quran.com.
+   .qv-full[data-v] renders a verse block; verse references inside .cite/.ref/.vref become tappable chips. */
+var dataEl=document.getElementById('qv-data');var QV={};try{QV=JSON.parse(dataEl.textContent)}catch(e){}
+var root=dataEl.closest('[data-qv-root]')||document.body;
+var AN='٠١٢٣٤٥٦٧٨٩';function arn(n){return String(n).replace(/\d/g,function(d){return AN[d]})}
+function keys(v){var m=String(v).match(/^(\d{1,3}):(\d{1,3})(?:\s*[-–]\s*(\d{1,3}))?$/);if(!m)return[];var a=+m[2],b=m[3]?+m[3]:a,o=[];for(var i=a;i<=b&&i<a+40;i++)o.push(m[1]+':'+i);return o}
+function has(v){var k=keys(v);return k.length&&k.every(function(x){return QV[x]})}
+function box(v){var ks=keys(v).filter(function(k){return QV[k]});if(!ks.length)return null;var d=document.createElement('div');d.className='qv-box';
+ var ar=ks.map(function(k){return QV[k][0]+' <span class="qv-n">﴿'+arn(k.split(':')[1])+'﴾</span>'}).join(' ');
+ var en=ks.map(function(k){return (ks.length>1?'<sup class="qv-sn">'+k.split(':')[1]+'</sup> ':'')+QV[k][1]}).join(' ');
+ var lab=v.replace('-','–');
+ d.innerHTML='<div class="qv-ar" lang="ar" dir="rtl">'+ar+'</div><div class="qv-en">'+en+'</div><div class="qv-src"><a href="https://quran.com/'+v.replace(':','/').replace('–','-')+'" target="_blank" rel="noopener">Qur’an '+lab+'</a> · Arabic and Khattab, <i>The Clear Quran</i>, via quran.com</div>';return d}
+var RX=/(\b\d{1,3}):(\d{1,3})(?:\s*[–-]\s*(\d{1,3}))?/g;
+function chipify(el){if(el.getAttribute('data-qv-done'))return;el.setAttribute('data-qv-done','1');
+ var w=document.createTreeWalker(el,NodeFilter.SHOW_TEXT,null),nodes=[],n;while(n=w.nextNode()){if(!n.parentNode.closest('a,button'))nodes.push(n)}
+ nodes.forEach(function(t){var s=t.nodeValue;RX.lastIndex=0;if(!RX.test(s))return;RX.lastIndex=0;var f=document.createDocumentFragment(),last=0,m;
+  while(m=RX.exec(s)){var v=m[1]+':'+m[2]+(m[3]?'-'+m[3]:'');if(+m[1]>114||!has(v))continue;f.appendChild(document.createTextNode(s.slice(last,m.index)));
+   var b=document.createElement('button');b.type='button';b.className='qv-chip';b.setAttribute('data-v',v);b.setAttribute('aria-expanded','false');b.title='Show the verse in Arabic and English';b.textContent=m[0];f.appendChild(b);last=m.index+m[0].length}
+  if(!last)return;f.appendChild(document.createTextNode(s.slice(last)));t.parentNode.replaceChild(f,t)})}
+function fill(){root.querySelectorAll('.qv-full[data-v]:not([data-qv-done])').forEach(function(el){el.setAttribute('data-qv-done','1');var b=box(el.getAttribute('data-v'));if(b){el.appendChild(b)}else{el.hidden=true}});
+ root.querySelectorAll('.cite,.ref,.vref').forEach(chipify)}
+root.addEventListener('click',function(e){var c=e.target.closest('.qv-chip');if(!c||!root.contains(c))return;e.preventDefault();e.stopPropagation();
+ var open=c._qv&&c._qv.parentNode;if(open){c._qv.remove();c._qv=null;c.setAttribute('aria-expanded','false');return}
+ var b=box(c.getAttribute('data-v'));if(!b)return;b.classList.add('qv-pop');var cl=document.createElement('button');cl.type='button';cl.className='qv-x';cl.setAttribute('aria-label','Close verse');cl.textContent='×';cl.onclick=function(ev){ev.stopPropagation();b.remove();c._qv=null;c.setAttribute('aria-expanded','false')};b.prepend(cl);
+ var anchor=c.closest('p,li,.srow,.w,.refs,.dua,td,.qa,div')||c;anchor.after(b);c._qv=b;c.setAttribute('aria-expanded','true')});
+var t=null;new MutationObserver(function(){clearTimeout(t);t=setTimeout(fill,30)}).observe(root,{childList:true,subtree:true});fill();
+})();
+</script>
+</div>
+
+</body>
+</html>
